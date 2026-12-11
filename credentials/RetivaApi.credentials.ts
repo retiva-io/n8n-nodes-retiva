@@ -15,7 +15,7 @@ export class RetivaApi implements ICredentialType {
 		dark: 'file:../nodes/Retiva/retiva.dark.svg',
 	} as const;
 
-	documentationUrl = 'https://github.com/retiva-io/retiva-integrations/tree/main/n8n#credentials';
+	documentationUrl = 'https://github.com/retiva-io/n8n-nodes-retiva#credentials';
 
 	properties: INodeProperties[] = [
 		{

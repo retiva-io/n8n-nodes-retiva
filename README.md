@@ -113,11 +113,11 @@ from GitHub Actions with npm provenance, so nothing is published from a
 laptop. Bump `version` in `package.json`, commit, then tag and push:
 
 ```bash
-git tag n8n-0.1.3
-git push origin n8n-0.1.3
+git tag 0.1.4
+git push origin 0.1.4
 ```
 
-`.github/workflows/n8n-publish.yml` lints, builds and publishes. It needs npm
+`.github/workflows/publish.yml` tests, builds and publishes. It needs npm
 Trusted Publishing set up for the package (repository
-`retiva-io/retiva-integrations`, workflow `n8n-publish.yml`) or an `NPM_TOKEN`
+`retiva-io/n8n-nodes-retiva`, workflow `publish.yml`) or an `NPM_TOKEN`
 secret.

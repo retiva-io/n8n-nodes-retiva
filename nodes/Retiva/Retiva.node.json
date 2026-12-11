@@ -6,12 +6,12 @@
 	"resources": {
 		"credentialDocumentation": [
 			{
-				"url": "https://github.com/retiva-io/retiva-integrations/tree/main/n8n#credentials"
+				"url": "https://github.com/retiva-io/n8n-nodes-retiva#credentials"
 			}
 		],
 		"primaryDocumentation": [
 			{
-				"url": "https://github.com/retiva-io/retiva-integrations/tree/main/n8n#readme"
+				"url": "https://github.com/retiva-io/n8n-nodes-retiva#readme"
 			}
 		]
 	}
